@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.npy
+*.mp4
+apercu*.png
+comparaison.png
