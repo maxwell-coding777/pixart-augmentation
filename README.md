@@ -3,6 +3,16 @@
 Transforme les images du dataset en images proches de ce que produit la caméra de la board :
 160x120, monochrome, pleine plage 0–255. Calibré sur 7 vidéos d'étalonnage (4378 frames).
 
+### Résultat sur des images du dataset
+
+Colonnes : image source | partie fixe (validation) | deux tirages d'entraînement.
+
+![Avant / après augmentation](docs/avant_apres.png)
+
+### Frames réelles de la caméra (référence)
+
+![Frames de la caméra QQVGA](docs/camera_reelle.png)
+
 Dépendances : `numpy`, `opencv-python`, `torch`, `torchvision` (>= 0.16 pour détection/segmentation).
 `validate.py` demande aussi `ffmpeg` (et `scikit-image` s'il n'a pas de dossier d'images).
 
